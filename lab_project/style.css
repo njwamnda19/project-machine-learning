@@ -1,0 +1,177 @@
+/* Clean & Minimalist CSS */
+:root {
+  --main: #4f46e5;
+  --muted: #64748b;
+  --line: rgba(148, 163, 184, 0.25);
+  --soft: rgba(148, 163, 184, 0.12);
+  --green: #16a34a;
+  --amber: #f59e0b;
+}
+
+.block-container {
+  padding-top: 3.5rem !important;
+  padding-bottom: 3rem;
+  max-width: 1120px;
+}
+
+.page-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 .25rem 0;
+}
+
+footer { visibility: hidden; }
+
+/* Styling Menu Navigasi Sidebar */
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+  gap: 0.35rem;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: all 0.15s ease;
+  cursor: pointer;
+  margin: 0;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+  background: var(--soft);
+}
+
+/* Sembunyikan bulatan radio button bawaan */
+section[data-testid="stSidebar"] div[role="radiogroup"] label > div:first-child {
+  display: none;
+}
+
+/* Highlight item menu yang sedang dipilih */
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
+  background: rgba(79, 70, 229, 0.12);
+  border-color: rgba(79, 70, 229, 0.35);
+  color: var(--main);
+  font-weight: 600;
+}
+
+/* Header & Tipografi */
+.hero {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+  border-radius: 12px;
+  padding: 1.6rem 1.8rem;
+  margin-bottom: 1.2rem;
+}
+.hero h1 { color: #fff; font-size: 1.6rem; font-weight: 700; margin: 0 0 .4rem 0; }
+.hero p { margin: 0; color: #e0e7ff; font-size: .95rem; line-height: 1.5; }
+.hero .chips { margin-top: 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.chip {
+  padding: .2rem .7rem;
+  border-radius: 999px;
+  font-size: .75rem;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.page-title { font-size: 1.5rem; font-weight: 700; margin: 0 0 .2rem 0; }
+.page-sub { color: var(--muted); font-size: .95rem; margin-bottom: 1.2rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; margin: 1.4rem 0 .2rem 0; }
+.section-sub { color: var(--muted); font-size: .88rem; margin-bottom: .8rem; }
+
+/* Kartu Umum */
+.kpi, .card, .mini, .step, .result-card {
+  background: var(--secondary-background-color, #ffffff);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.kpi { padding: 1rem 1.1rem; border-left: 4px solid var(--main); height: 100%; }
+.kpi-label { font-size: .74rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+.kpi-value { font-size: 1.65rem; font-weight: 700; margin: .15rem 0; }
+.kpi-sub { font-size: .8rem; color: var(--muted); }
+.kpi-teal { border-left-color: #0d9488; }
+.kpi-amber { border-left-color: var(--amber); }
+.kpi-violet { border-left-color: #7c3aed; }
+.kpi-green { border-left-color: var(--green); }
+
+.card { padding: 1.1rem 1.25rem; margin-bottom: 1rem; height: 100%; }
+.card h4 { margin: 0 0 .35rem 0; font-size: 1rem; font-weight: 700; }
+.card p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
+
+/* Catatan / Callout */
+.note {
+  background: rgba(79, 70, 229, 0.08);
+  border-left: 4px solid var(--main);
+  border-radius: 8px;
+  padding: .85rem 1.1rem;
+  font-size: .9rem;
+  line-height: 1.55;
+  margin: .8rem 0;
+}
+.note.warn { background: rgba(245, 158, 11, 0.1); border-left-color: var(--amber); }
+.note.ok { background: rgba(22, 163, 74, 0.1); border-left-color: var(--green); }
+
+/* Badge Status */
+.badge { display: inline-block; padding: .22rem .75rem; border-radius: 999px; font-weight: 600; font-size: .78rem; }
+.badge-hot, .badge-ok { background: #dcfce7; color: #166534; }
+.badge-warm { background: #ecfccb; color: #3f6212; }
+.badge-cool { background: #fef3c7; color: #92400e; }
+.badge-cold { background: var(--soft); color: var(--muted); }
+.badge-bad { background: #fee2e2; color: #991b1b; }
+
+/* Hasil Simulasi */
+.result-card { padding: 1.3rem 1.5rem; border-top: 5px solid var(--muted); margin-bottom: 1rem; }
+.result-card.hot { border-top-color: var(--green); }
+.result-card.warm { border-top-color: #65a30d; }
+.result-card.cool { border-top-color: var(--amber); }
+.result-card.cold { border-top-color: var(--muted); }
+.result-model { font-size: .75rem; font-weight: 700; text-transform: uppercase; color: var(--muted); letter-spacing: .04em; }
+.result-title { font-size: 1.45rem; font-weight: 700; margin: .25rem 0 .4rem 0; }
+.result-score { font-size: 2.1rem; font-weight: 700; }
+.result-score small { font-size: .85rem; color: var(--muted); font-weight: 400; margin-left: .35rem; }
+.result-action { margin-top: .9rem; padding: .75rem .95rem; border-radius: 8px; background: var(--soft); font-size: .9rem; line-height: 1.5; }
+
+.mini { padding: .85rem 1rem; height: 100%; }
+.mini .m-name { font-weight: 600; font-size: .9rem; display: flex; align-items: center; gap: .45rem; }
+.mini .m-score { font-size: 1.35rem; font-weight: 700; margin: .3rem 0; }
+.mini.active { border: 1.5px solid var(--main); }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+.consensus {
+  margin: .9rem 0;
+  padding: .8rem 1.1rem;
+  border-radius: 8px;
+  background: rgba(79, 70, 229, 0.08);
+  border: 1px dashed var(--main);
+  font-size: .92rem;
+}
+
+/* Langkah Perhitungan */
+.step { display: flex; gap: .9rem; align-items: flex-start; padding: .95rem 1.1rem; margin: 1rem 0 .7rem 0; }
+.step-no {
+  flex: 0 0 28px; height: 28px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  font-weight: 700; font-size: .85rem;
+  color: #fff; background: var(--main);
+}
+.step-title { font-weight: 700; font-size: .98rem; margin-bottom: .15rem; }
+.step-body { color: var(--muted); font-size: .88rem; line-height: 1.5; }
+
+.formula {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .84rem;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: .85rem 1.1rem;
+  border-radius: 8px;
+  margin: .5rem 0 .9rem 0;
+  overflow-x: auto;
+  line-height: 1.65;
+}
+.formula b { color: #a5b4fc; }
+.formula .ok { color: #86efac; }
+
+/* Komponen Streamlit */
+div.stButton > button { width: 100%; border-radius: 8px; font-weight: 500; }
+div[data-testid="stGraphVizChart"] { overflow-x: auto; }

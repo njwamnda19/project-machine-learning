@@ -1,0 +1,8 @@
+streamlit>=1.50
+plotly>=5.20
+pandas>=2.2
+numpy
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+joblib
+matplotlib

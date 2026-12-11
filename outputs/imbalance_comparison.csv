@@ -1,0 +1,9 @@
+Model,Strategi,F1 (CV),Recall (CV),Precision (CV),Waktu (s)
+Decision Tree,baseline,0.563,0.575,0.551,6.047
+Decision Tree,class_weight,0.552,0.546,0.559,0.763
+Decision Tree,smote,0.565,0.6,0.534,1.921
+KNN,baseline,0.468,0.369,0.643,0.585
+KNN,smote,0.46,0.708,0.34,0.871
+SVM (RBF),baseline,0.579,0.47,0.754,8.671
+SVM (RBF),class_weight,0.642,0.753,0.56,12.261
+SVM (RBF),smote,0.638,0.723,0.57,29.69
